@@ -1,19 +1,54 @@
 ---
-{"dg-publish":true,"permalink":"/gameflow-web/","tags":["gardenEntry"],"dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/gameflow-web/","title":"The Gambler Redemption · 3D 美漫策划案","tags":["gardenEntry","home","moc"],"dg-note-properties":{"tags":["gardenEntry","home","moc"]}}
 ---
 
+# 🎲 The Gambler Redemption · 3D 美漫策划案总索引
 
-# 🎲 赌博宇宙 · 游戏流程
+> **Unity 6（URP 3D）· 第一人称 3D 美漫风格动作扑克 Roguelite**  
+> **视觉灵魂**：杰克·科比（Jack Kirby）黑点动能与分层抽帧 × Art Deco 午夜赌场  
+> **主角原型**：[[01_角色与战斗/Renato\|Renato]]（漫威牌皇 Gambit 原型） & [[01_角色与战斗/Evander\|Evander]]（3D 第一人称太刀近战）
 
-| 场景入口 | → 下一站 | → 分支起点 |
-| :--- | :--- | :--- |
-| [[scene/startmenu\|startmenu]] | [[scene/casinoscene\|casinoscene]] | [[scene/mainworld\|mainworld]] |
+---
 
-## 五指花园
-- [[scene/thumbchapter\|thumbchapter]] · 拇指boss [[enemy/thumbboss：Atalas\|thumbboss：Atalas]]
-- [[scene/indexchapter\|indexchapter]] · 食指boss [[enemy/indexboss：Legion\|indexboss：Legion]]
-- [[scene/midchapter\|midchapter]] · 中指boss [[enemy/midboss：Goliath\|midboss：Goliath]]
-- [[scene/ringchapter\|ringchapter]] · 无名指boss [[enemy/ringboss：Vesper\|ringboss：Vesper]]
-- [[scene/pinkychapter\|pinkychapter]] · 小指boss [[enemy/pinkyboss：Mercury\|pinkyboss：Mercury]]
+## 一、主循环总览
 
-> 收集全部手指后 → 判定 [[machanism/greed\|greed]] 值及携带 [[character/Evander\|Evander]] 的情况 → 多重结局
+| 阶段 1 · 启动与大厅 | → 阶段 2 · 主世界中枢 | → 阶段 3 · 五指章节（每章 3 阶段） | → 阶段 4 · 终局结算 |
+| :--- | :--- | :--- | :--- |
+| [[02_五指章节与场景/场景流转与大厅\|StartMenu → CasinoScene]] | [[02_五指章节与场景/场景流转与大厅\|MainWorldScene]] | `Scene1 立体战房` → [[02_五指章节与场景/随机事件池\|EventScene]] → `Scene2 具名 Boss` | 集齐五指 → [[04_核心机制与经济/贪婪与多结局\|2×2 多结局]] |
+
+---
+
+## 二、快速目录导航（MOC）
+
+### 00 · 总纲与美术标准
+- [[00_总览/游戏总纲\|游戏总纲]] —— 世界观、轮回暗线、核心玩法闭环与双主角对照
+- [[00_总览/美术与科比特效规范\|美术与科比特效规范]] —— 统一色板、Kirby Krackle 黑点能量、分层抽帧、冲击帧与拟声词字典
+- [[00_总览/3D操作与手感规范\|3D操作与手感规范]] —— 第一人称战斗 / 第三人称大厅、全键位与动作节奏
+
+### 01 · 角色、反派与技能形态
+- [[01_角色与战斗/Renato\|Renato]] —— 牌皇原型外观、十指义指、10 牌型 3D 招式、L1–L10 完整升级树、长棍冲击波
+- [[01_角色与战斗/Evander\|Evander]] —— 3D 第一人称太刀流、10 武技、L1–L10 完整升级树、突进与完美弹反
+- [[01_角色与战斗/动能投射物与技能形态\|动能投射物与技能形态]] —— 动能飞牌、蓄力粘弹、重爆牌、牌龙、魅惑牌、长棍波与弹珠折射
+- [[01_角色与战斗/反派_Chaos\|反派_Chaos]] —— 赌博宇宙神秘庄家
+- [[01_角色与战斗/神秘商人\|神秘商人]] —— “上一轮的自己”轮回提示 + 完整商品池（含恶魔黑市）
+
+### 02 · 五指章节与随机事件
+- [[02_五指章节与场景/场景流转与大厅\|场景流转与大厅]] —— 开始菜单、Art Deco 赌场大厅与主世界
+- [[02_五指章节与场景/01_拇指章节_硬币圣殿\|01_拇指章节_硬币圣殿]] · Boss Atalas（空中射币翻面反制）· 奖励：满牌自选替换
+- [[02_五指章节与场景/02_食指章节_色子迷宫\|02_食指章节_色子迷宫]] · Boss Legion（色子护盾破甲）· 奖励：顺序分段抽牌
+- [[02_五指章节与场景/03_中指章节_老虎机回廊\|03_中指章节_老虎机回廊]] · Boss Goliath（三同护盾破甲）· 奖励：牌库容量增减
+- [[02_五指章节与场景/04_无名指章节_地狱证交所\|04_无名指章节_地狱证交所]] · Boss Vesper（卖血做多砸穿 Boss）· 奖励：固定 1 张核心牌
+- [[02_五指章节与场景/05_小指章节_立体弹珠台\|05_小指章节_立体弹珠台]] · Boss Mercury（弹珠柱折射分裂）· 奖励：红黑同色合并花色
+- [[02_五指章节与场景/随机事件池\|随机事件池]] —— 事件 1（解锁 Evander）与事件 2–5 奇遇
+
+### 03 · 敌人与 Boss 图鉴
+- [[03_敌人与Boss图鉴/敌人数值与3D造型总表\|敌人数值与3D造型总表]] —— 全敌人数值、Harlequin 3D 族谱与骰面防御表
+- [[03_敌人与Boss图鉴/5具名Boss详细战报\|5具名Boss详细战报]] —— 五位具名 Boss 数值、3D 空间招式与反制闭环
+
+### 04 · 核心机制与经济
+- [[04_核心机制与经济/牌库与五指规则\|牌库与五指规则]] —— `DeckSystem` 红线与五指唯一能力表
+- [[04_核心机制与经济/互触系统\|互触系统]] —— 纯局内互触连携、包含判定与 0.25s 分镜式追击
+- [[04_核心机制与经济/货币升级与Depth难度\|货币升级与Depth难度]] —— 四类货币、老千币、吧台升级上限与 Depth 0–4 完整系数
+- [[04_核心机制与经济/贪婪与多结局\|贪婪与多结局]] —— 三段式 Greed 博弈（恶魔筹码区红利）、Greedy 形态与 2×2 四结局
+- [[04_核心机制与经济/地狱股市与篝火牌桌\|地狱股市与篝火牌桌]] —— 实时大盘联动与篝火疗伤/牌序整理
+- [[04_核心机制与经济/伤害公式与异常状态\|伤害公式与异常状态]] —— 统一受击公式与流血/中毒/魅惑 3D 效果
