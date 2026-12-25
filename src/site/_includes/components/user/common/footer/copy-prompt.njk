@@ -1,0 +1,30 @@
+<script>
+(function () {
+  document.addEventListener("DOMContentLoaded", function () {
+    const blocks = document.querySelectorAll("main.content pre");
+    blocks.forEach(function (pre) {
+      if (pre.querySelector(".copy-prompt-btn")) return;
+      pre.style.position = "relative";
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "copy-prompt-btn";
+      btn.textContent = "复制提示词";
+      btn.addEventListener("click", function () {
+        const codeEl = pre.querySelector("code");
+        const text = (codeEl ? codeEl.innerText : pre.innerText).replace(/复制提示词$|已复制 ✓$/, "").trim();
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(text).then(function () {
+            btn.textContent = "已复制 ✓";
+            btn.classList.add("copied");
+            setTimeout(function () {
+              btn.textContent = "复制提示词";
+              btn.classList.remove("copied");
+            }, 1600);
+          });
+        }
+      });
+      pre.appendChild(btn);
+    });
+  });
+})();
+</script>

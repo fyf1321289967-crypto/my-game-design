@@ -290,15 +290,45 @@ body {
       border: 2.5px solid var(--tgr-ink) !important;
       border-left: 6px solid var(--tgr-cyan) !important;
       box-shadow: var(--tgr-shadow-sm) !important;
-      padding: 14px 16px !important;
+      padding: 36px 16px 14px !important;
       border-radius: 2px !important;
       overflow-x: auto;
+      white-space: pre-wrap !important;
+      word-break: break-word;
 
       code {
         background: transparent !important;
         border: none !important;
         padding: 0 !important;
-        color: #e6dcff !important;
+        color: #e9e0ff !important;
+        font-size: 0.87rem !important;
+        line-height: 1.68 !important;
+      }
+
+      .copy-prompt-btn {
+        position: absolute;
+        top: 6px;
+        right: 8px;
+        background: var(--tgr-gold) !important;
+        color: var(--tgr-ink) !important;
+        border: 2px solid var(--tgr-ink) !important;
+        box-shadow: 2px 2px 0 var(--tgr-ink);
+        font-size: 0.75rem !important;
+        font-weight: 800;
+        padding: 3px 10px !important;
+        cursor: pointer;
+        transition: transform 70ms steps(2), background 70ms steps(2);
+
+        &:hover {
+          background: var(--tgr-magenta) !important;
+          color: #fff !important;
+          transform: translate(-1px, -1px);
+        }
+
+        &.copied {
+          background: var(--tgr-jade) !important;
+          color: var(--tgr-ink) !important;
+        }
       }
     }
 
@@ -531,6 +561,11 @@ body {
       &.card-magenta { border-top-color: var(--tgr-magenta); }
       &.card-cyan { border-top-color: var(--tgr-cyan); }
       &.card-jade { border-top-color: var(--tgr-jade); }
+      &.card-full {
+        grid-column: 1 / -1;
+        background: linear-gradient(110deg, #1d1133 0%, #2b1031 100%);
+        border-top: 6px solid var(--tgr-magenta);
+      }
 
       &:hover {
         transform: translate(-3px, -3px);

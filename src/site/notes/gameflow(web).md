@@ -13,7 +13,7 @@
     <div class="comic-cta-row">
       [[00_总览/游戏总纲|阅读游戏总纲]]
       [[01_角色与战斗/Renato|牌皇 Renato]]
-      [[00_总览/美术与科比特效规范|科比美漫美术规范]]
+      [[05_提示词工坊/02_动作与杰克科比特效提示词|🛠️ 动作特效建模提示词]]
     </div>
   </div>
   <div class="comic-hero-art">
@@ -93,6 +93,16 @@
       <li>[[04_核心机制与经济/货币升级与Depth难度|货币、升级与 Depth 0–4]] — 三档币、老千币与难度表</li>
       <li>[[04_核心机制与经济/贪婪与多结局|贪婪博弈与 2×2 多结局]] — 恶魔筹码区红利与四结局</li>
       <li>[[04_核心机制与经济/地狱股市与篝火牌桌|地狱股市与篝火牌桌]] · [[04_核心机制与经济/伤害公式与异常状态|伤害公式与异常状态]]</li>
+    </ul>
+  </div>
+
+  <div class="comic-card card-full">
+    <div class="card-kicker">04 · GPT / BLENDER 4.5 PROMPT WORKSHOP（每段带一键复制按钮）</div>
+    <div class="card-title">🛠️ 3D 建模、动作抽帧与杰克·科比特效提示词工坊</div>
+    <ul>
+      <li>[[05_提示词工坊/01_角色武器与场景建模提示词|01 · 角色、武器与核心机关建模提示词]] — 通用工程契约头 + Renato/Evander 双视角、16 骨精修手、充能长棍、太刀与弹珠柱/篝火/老千币</li>
+      <li>[[05_提示词工坊/02_动作与杰克科比特效提示词|02 · 动作抽帧节奏 &amp; 杰克·科比 3D 特效建模 / Shader 提示词]] — Kirby Krackle 爆裂球、蓄力电弧笼、3D 动能牌龙、长棍月牙波、太刀水墨弧、Boss 门控六边形护盾与 Shader 规范</li>
+      <li>[[05_提示词工坊/03_敌人与5具名Boss建模提示词|03 · 敌人族谱与 5 具名 Boss 建模提示词]] — Harlequin 荷官杂兵 + 5 章节怪 + Atalas（含可射空中巨币）/ Legion / Goliath / Vesper / Mercury 全套建模 Prompt</li>
     </ul>
   </div>
 </div>
