@@ -109,3 +109,25 @@
 - 液态感多面体银汞装甲（Silver 主甲 + Obsidian 关节缝 + PinOrange 霓虹橙高速导流条），背部展开如孔雀尾羽般的**八向环形弹珠发射翼**（清晰呼应“向立体八方连发 10 枚弹丸”的招式）；
 - 头部为锐利流线型无面飞翼头盔，面罩正中一道发光洋红/霓虹橙横向目镜（Vita/PinOrange = 弱点），双手为双联转轮钢珠发射臂。三角面 ≤ 24,000，带 BasisX/Y/Z 导出。
 ```
+
+---
+
+## 三、幕后反派 · 神秘庄家 Chaos（赌场大厅 / 终章过场核心 NPC）
+
+```text
+请一次性输出一份完整的 Blender 4.5 Python（bpy/bmesh）脚本，在固定目录 r"D:\GameDev\Models\Chaos" 生成【反派 · 神秘庄家 Chaos（NPC_Chaos.fbx）】3D 美漫雕塑模型。
+
+【通用硬性契约】
+- 风格：3D 美漫硬边剪影 + Art Deco 邪典赌神质感；米制单位，总高 2.15m（比主角高出一头极具压迫感），脚底贴 Z=0，面向 -Y。
+- 法线闭合水密朝外；材质槽仅使用：Obsidian, Black, Midnight, Bordeaux, Oxblood, Bone, Gilt, Antique, Vita, Core。
+- 同级创建 BasisX/Y/Z 三个 Empty；导出 FBX（axis_forward='-Z', axis_up='Y', apply_unit_scale=True, add_leaf_bones=False, use_selection=True, mesh_smooth_type='OFF'），总三角面 ≤ 22,000。
+
+【造型设计：剥夺十指的宇宙荷官】
+1. 头部与面具：戴一顶高耸锐利的 Art Deco 暗墨礼帽（Black + Gilt 金带 + 帽檐斜插一枚发光洋红王牌 Vita），面部是一副完全光滑无口鼻的**象牙白裂纹半面具（Bone + Black 裂痕）**，眼眶深黑，只浮现一只居中的**发光洋红独眼菱瞳（Vita + Core）**。
+2. 礼服与披风：修长夸张的高垫肩燕尾礼服（Midnight/Obsidian 主体 + Bordeaux 暗红翻领 + 胸口三枚鎏金黑桃排扣 Gilt），下摆与长披风做成硬朗锐利的折角撕裂状，仿佛漂浮在暗紫虚空中。
+3. 标志细节“十指收藏环”：背后斜浮着一圈由**纯黑能量与鎏金爪托（Black + Gilt）**组成的环形轮盘，环上规则悬浮着 5 枚发光金色/洋红手指剪影圣物（Gilt + Vita）与 6 张环绕旋转的悬空扑克牌（Bone + Vita）。
+4. 双手：修长戴白手套的荷官之手（Bone + Obsidian 缝线），右手优雅捏牌、左手微摊呈“请君入局”姿态。
+
+【输出验收】
+- 保存 Chaos.blend 与 NPC_Chaos.fbx 至 D:\GameDev\Models\Chaos\，渲染 Front.png、ThreeQuarter.png、Back.png 三张 1024×1024 EEVEE 验收图并打印面数与材质清单。
+```
